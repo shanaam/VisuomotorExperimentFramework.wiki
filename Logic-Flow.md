@@ -7,6 +7,7 @@ How does the controller execute tasks:
 The logic of a task is housed in a class. This class is a child of the BaseTask class. For all tasks, we must implement the following variables:
 
 Home -> a GameObject that acts as our starting point for the trial
+
 Target -> a GameObject that acts as the destination for the user
 
 Since they are GameObjects, they can arbitrarily be anything.
