@@ -8,7 +8,7 @@ Documentation WIP
 | Key | Value | Description |
 |-----|-------|-------------|
 |exp_record_score| Boolean| Whether the "score" of the task is logged to result|
-|per_block_type| "instruction" or "aligned" or "rotated"|
+|per_block_type| "instruction" or "aligned" or "rotated"| instruction: |
 |per_block_rotation| Float|
 |per_block_targetListToUse| List of floats| Angle in degrees of target (90 is forward)|
 |per_block_show_path| Boolean| Whether to show the path the pinball took after the ball stops|
