@@ -26,11 +26,19 @@ Documentation WIP
 
 ### Logged Parameters
 -Direction Indicator Position
+
 -Last Position In Target
+
 -Home Position
+
 -Target Position
+
 -Distance between pinball and target
+
 -Indicator Angle
+
 -Spring Pull Distance
+
 -per_block_show_path
+
 -per_block_tilt_after_fire
