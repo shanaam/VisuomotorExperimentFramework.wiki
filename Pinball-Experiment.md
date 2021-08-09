@@ -15,7 +15,7 @@ Documentation WIP
 |per_block_tilt_after_fire| Boolean| Whether tilt is shown before or after firing|
 |per_block_list_camera_tilt| List of floats| Tilt angle in degrees of camera, back wall, bonus text|
 |per_block_list_surface_tilt| List of floats| Tilt angle in degrees of physics surface|
-|per_block_obstacle| Boolean| Whether an obstacle is placed halfway between the ball and the target|
+|per_block_obstacle| Boolean| Whether an obstacle is placed halfway between the ball and the target. If user hits the obstacle, the trial ends.|
 |per_block_instruction| | | Instruction text|
 |per_block_surface_materials| |
 |per_block_track_score| Boolean| Whether this is a practice round|
