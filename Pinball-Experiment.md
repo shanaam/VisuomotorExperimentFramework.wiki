@@ -68,7 +68,7 @@ Ball trail is shown, final score is calculated,
 | Key | Value | Description |
 |-----|-------|-------------|
 |exp_record_score| Boolean| Whether the "score" of the task is logged to result|
-|per_block_type| "instruction" or "aligned" or "rotated"| instruction: See Instruction task. aligned: Perturbation is off. rotated: Perturbation is on|
+|per_block_type| "instruction" or "aligned" or "rotated"| |
 |per_block_rotation| Float| Perturbation angle|
 |per_block_targetListToUse| List of floats| Angle in degrees of target (90 is forward)|
 |per_block_show_path| Boolean| Whether to show the path the pinball took after the ball stops|
@@ -80,6 +80,11 @@ Ball trail is shown, final score is calculated,
 |per_block_surface_materials| | |
 |per_block_track_score| Boolean| Whether this is a practice round|
 |per_block_timerTime| Float| Time in seconds user has to fire pinball in order to receive points|
+
+`instruction`: Replaces trial with instruction trial that uses `per_block_instruction`.
+`aligned`: Perturbation is disabled.
+`rotated`: Perturbation is enabled. Initial ball direction is influenced by `per_block_rotation`.
+
 
 ### Tracked Parameters
 -Pinball position
