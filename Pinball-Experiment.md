@@ -82,7 +82,9 @@ Ball trail is shown, final score is calculated,
 |per_block_timerTime| Float| Time in seconds user has to fire pinball in order to receive points|
 
 `instruction`: Replaces trial with instruction trial that uses `per_block_instruction`.
+
 `aligned`: Perturbation is disabled.
+
 `rotated`: Perturbation is enabled. Initial ball direction is influenced by `per_block_rotation`.
 
 
@@ -92,7 +94,7 @@ Ball trail is shown, final score is calculated,
 ### Logged Parameters
 -Direction Indicator Position
 
--Last Position In Target
+-Last Position In Target (the closest position the pinball has ever been to the target)
 
 -Home Position
 
