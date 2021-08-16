@@ -2,8 +2,8 @@ Parent class of Pinball, Tooltask.
 
 ### Protected Methods
 
-`SetTilt`
+`SetTilt`:
 * Rotates an object `obj` around an axis `axis` by angle `angle` in degrees. 
 
-`SetSurfaceMaterial`
+`SetSurfaceMaterial`:
 * Sets the material of the GameObject in the scene named "Surface" to `material`.
