@@ -1,6 +1,15 @@
 ### Description of how it works
 . . .
 
+
+### List of JSON parameters
+| Key | Value | Description |
+|-----|-------|-------------|
+|. . .| . . .| . . .|
+
+Variables: 
+
+
 Setup:
 
 * 
@@ -9,11 +18,6 @@ Step 0:
 
 . . .
 * 
-
-### List of JSON parameters
-| Key | Value | Description |
-|-----|-------|-------------|
-|. . .| . . .| . . .|
 
 ### Tracked Parameters
 
