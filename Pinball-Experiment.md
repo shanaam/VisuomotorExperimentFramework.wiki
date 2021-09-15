@@ -7,11 +7,9 @@ The user pulls back a spring to launch a ball towards a target.
 
 Setup:
 
-* `GameObject.Find`'s all necessary gameobjects in task prefab. 
-* Sets the position of the target according to the JSON. 
+* `GameObject.Find`'s all necessary gameobjects in task prefab, excluding those already found in BilliadsTask. 
 * Enables the obstacle according to the JSON. 
 * Sets the tilt if `per_block_tilt_after_fire` is false.
-* Sets `trackScore` based on the JSON.
 * Sets timer time based on JSON.
 * Sets the surface materials based on JSON, using `SetSurfaceMaterial` in `BaseTask`.
 
