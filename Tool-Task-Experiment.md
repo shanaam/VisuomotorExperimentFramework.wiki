@@ -19,8 +19,20 @@ Impact:
 
 Step 0:
 
-. . .
-* 
+Impact: 
+* Increments when mouse gets close to tool.
+
+Slingshot:
+* Increments when mouse gets close to ball.
+
+Curling: 
+* Increments when mouse gets close to ball.
+
+Step 1:
+
+* Play audio cue and set missed to true if timer runs out.
+
+
 
 ### List of JSON parameters
 | Key | Value | Description |
