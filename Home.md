@@ -10,7 +10,7 @@ Head over to our [[Creating an Experiment|Creating-an-Experiment]] page for inst
 
 Note: We also have a helper app to create working JSON files in a GUI (WIP).
 
-Currently supported tasks include: 
+### Currently supported tasks include: 
 - Reaching tasks (e.g. visuomotor rotation tasks)
 - Head-based gaze tracking tasks (e.g. localization tasks)
 - Billiard type tasks (e.g. the pingolf experiment)
@@ -20,4 +20,4 @@ Please see our [[Pinball Experiment|Pinball-Experiment]] and [[Reach to Target E
 
 For paradigms like visuomotor rotations, we also have hardware and accessories you can use in the lab.
 
-Please contact Shanaa if interested!
+### Please contact Shanaa if interested!
