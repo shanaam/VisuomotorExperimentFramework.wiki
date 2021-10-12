@@ -12,7 +12,7 @@ Currently supported tasks include:
 - Billiard type tasks (e.g. the pingolf experiment)
 - Driving / trail making tasks 
 
-Please see our [[Pinball Experiment|Pinball-Experiment]] and  pages for examples!
+Please see our [[Pinball Experiment|Pinball-Experiment]] and [[Reach to Target Experiment|Reach-to-Target-Experiment]] pages for examples!
 
 For paradigms like visuomotor rotations, we also have hardware and accessories you can use in the lab 
 
