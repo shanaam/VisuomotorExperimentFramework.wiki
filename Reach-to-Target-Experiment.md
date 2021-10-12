@@ -50,19 +50,24 @@ Final target ball to be reached.
 |per_block_waterPresent| List of floats| if water is present and the depth of the water|
 |per_block_timerTime| Floats| TBA|
 
-`nocursor`: TBA.
+`instruction`: Replaces trial with instruction trial that uses `per_block_instruction`.
 
-`instruction`: TBA.
+`aligned`: Move-to-target trial. Perturbation is disabled.
 
-`aligned`: TBA.
+`nocursor`:  Move-to-target trial. Open loop trial (no visual feedback of hand position).
 
-`rotated`: TBA.
+`rotated`:  Move-to-target trial. Perturbation is enabled. Visual hand path is influenced by `per_block_rotation`.
 
-`clamped`: TBA.
+`clamped`: Move-to-target trial. Visual hand path is clamped to a rotation set by `per_block_rotation`, relative to a direct path to target.
+
 
 
 ### Tracked Parameters
--TBA
+- Cursor path
+- Real hand path
 
 ### Logged Parameters
--TBA
+- Rotation
+- Target location (angle and distance)
+- Trial type
+- Visual feedback
