@@ -21,3 +21,4 @@ Please see our [[Pinball Experiment|Pinball-Experiment]] and [[Reach to Target E
 For paradigms like visuomotor rotations, we also have hardware and accessories you can use in the lab.
 
 ### Please contact Shanaa if interested!
+s.modcha@gmail.com
