@@ -1,4 +1,4 @@
-# Welcome to the VisuomotorExperimentFramework wiki!
+# Welcome to the Visuomotor Experiment Framework wiki!
 
 ## This is an experiment creation tool for experimenters.
 
