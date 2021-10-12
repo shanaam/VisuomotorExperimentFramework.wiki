@@ -6,6 +6,8 @@
 You can create common visuomotor learning experiments with little to no coding using our frameworks.
 You can also create custom experiments that build on top of one of our base tasks, starting at various levels of abstraction within a task.
 
+Head over to our [[Pinball Experiment|Pinball-Experiment]] page for instructions on setting up an experiment (or ask Shanaa!).
+
 Currently supported tasks include: 
 - Reaching tasks (e.g. visuomotor rotation tasks)
 - Head-based gaze tracking tasks (e.g. localization tasks)
