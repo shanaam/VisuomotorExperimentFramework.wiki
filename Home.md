@@ -12,4 +12,6 @@ Currently supported tasks include:
 - Billiard type tasks (e.g. the pingolf experiment)
 - Driving / trail making tasks 
 
-For paradigms like visuomotor rotations, we also have hardware and accessories you can use in the lab (please contact Shanaa if interested!)
+For paradigms like visuomotor rotations, we also have hardware and accessories you can use in the lab 
+
+Please contact Shanaa if interested!
