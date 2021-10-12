@@ -7,6 +7,7 @@ You can create common visuomotor learning experiments with little to no coding u
 You can also create custom experiments that build on top of one of our base tasks, starting at various levels of abstraction within a task.
 
 Head over to our [[Creating an Experiment|Creating-an-Experiment]] page for instructions on setting up an experiment (or ask Shanaa!).
+
 Note: We also have a helper app to create working JSON files in a GUI (WIP).
 
 Currently supported tasks include: 
