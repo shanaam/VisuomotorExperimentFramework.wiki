@@ -12,6 +12,8 @@ Currently supported tasks include:
 - Billiard type tasks (e.g. the pingolf experiment)
 - Driving / trail making tasks 
 
+Please see our [Pinball experiment](#anchors-in-markdown) and [Reach experiment](#anchors-in-markdown) pages for examples!
+
 For paradigms like visuomotor rotations, we also have hardware and accessories you can use in the lab 
 
 Please contact Shanaa if interested!
