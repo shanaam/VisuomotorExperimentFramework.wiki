@@ -19,7 +19,8 @@ By the end of this tutorial you will understand:
 - How to end the trial and perform data collection
 
 # Creating a JSON
-At the time of this writing, A GUI that allows you to create JSONs compatible with the framework is not completed. This section will go over how to create a JSON file and some reserved keywords used in our framework.
+This section will go over how to create a JSON file and some reserved keywords used in our framework.
+COMING SOON: A GUI for creating the required JSON files is in development
 
 Our framework uses the UXF framework, which uses JSON files to configure experiments. These are stored in StreamingAssets and usually have the following structure:
 ```json
