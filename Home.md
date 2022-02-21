@@ -2,7 +2,6 @@
 
 ## This is an experiment creation tool for experimenters.
 
-### This tool is flexible: 
 You can create common visuomotor learning experiments with little to no coding using our frameworks.
 You can also create custom experiments that build on top of one of our base tasks, starting at various levels of abstraction within a task.
 
