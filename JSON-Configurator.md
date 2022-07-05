@@ -79,3 +79,27 @@ This can be either a dropdown, or input field.
 Allows you to enter a new value for the currently selected block property.
 This checks that the new value is the correct type (e.g. an integer).
 
+# Experiment Parameters Screen 
+![Capture](https://user-images.githubusercontent.com/72227104/177407352-c247f579-461b-4248-a74f-c8446eab1040.JPG)
+
+This screen allows you to set the properties for experiment-wide parameters.
+
+This can include lists used by block parameters, instruction text, and optional parameters.
+
+## 1: Experiment Parameters Dropdown
+Allows you to select an existing experiment property to edit. Selecting a property fills out the Property Name and Property Value fields.
+
+## 2: Property Name
+This displays the name of the currently selected property. You can add a new property by typing in a name here, and clicking Update.
+
+## 3: Property Value
+This displays the value of the currently selected property. You can change the value of a property by typing in a new value, and clicking Update.
+
+## 4: Update Button
+If the text entered in Property Name already exists as a property, this button updates that property. If the property doesn't exist, then this button creates it. 
+
+## 5: Delete Button
+Deletes the currently selected property.
+
+## 6: Properties List
+Lists all experiment properties in use, and their values. You can click on a property to select it.
