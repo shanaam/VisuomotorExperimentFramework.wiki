@@ -85,6 +85,21 @@ Ball trail is shown, final score is calculated,
 
 `rotated`: Perturbation is enabled. Initial ball direction is influenced by `per_block_rotation`.
 
+### List of Optional JSON parameters
+| Key | Value | Description |
+|-----|-------|-------------|
+|per_trial_dynamic_tilt| | With dynamic tilt, the surface tilts from flat to surface_tilt depending on the ball's distance to the target.|
+|per_block_dynamic_tilt_curve| "sin" or "cos" or "linear"| Determines how the surface should map the ball-target distance to a tilt.|
+
+
+As the ball gets closer to the target:
+`sin`: The surface goes from flat, to surface_tilt, to -surface_tilt, to flat, along a sine curve.
+
+`cos`: The surface goes from flat, to surface_tilt, to flat, along a curve.
+
+`linear`: The surface goes from flat, to surface_tilt.
+
+
 
 ### Tracked Parameters
 -Pinball position
