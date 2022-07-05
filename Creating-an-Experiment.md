@@ -27,6 +27,7 @@ Our framework uses the UXF framework, which uses JSON files to configure experim
 ```json
 {
  "experiment_mode" : "experiment_name",
+ "optional_params": [ ],
  "per_block_parameter" : ["parameter1", "parameter2", ...]
  "per_block_second_parameter" : [1, 3, ...]
  "per_block_n" : [3, 3, ...]
