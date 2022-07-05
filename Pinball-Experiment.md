@@ -93,6 +93,7 @@ Ball trail is shown, final score is calculated,
 
 
 As the ball gets closer to the target:
+
 `sin`: The surface goes from flat, to surface_tilt, to -surface_tilt, to flat, along a sine curve.
 
 `cos`: The surface goes from flat, to surface_tilt, to flat, along a curve.
