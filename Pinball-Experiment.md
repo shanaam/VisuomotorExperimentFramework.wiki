@@ -123,3 +123,9 @@ As the ball gets closer to the target:
 -per_block_show_path
 
 -per_block_tilt_after_fire
+
+-error size
+
+-surface tilt (when dynamic)
+
+-aligned pinball position (when dynamic)
