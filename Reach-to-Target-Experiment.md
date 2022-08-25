@@ -41,6 +41,7 @@ Final target ball to be reached.
 ### List of JSON parameters
 | Key | Value | Description |
 |-----|-------|-------------|
+|optional_params| vr, return_visible| include to toggle|
 |track_score| Boolean| Whether the "score" of the task is logged to result|
 |per_block_type| "nocursor" or "aligned" or "rotated" or "clamped"| |
 |per_block_rotation| Float| Perturbation angle|
